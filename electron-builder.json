@@ -1,0 +1,48 @@
+{
+  "appId": "com.universaldrawingstudio.app",
+  "productName": "Universal Drawing Studio",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "electron/**/*",
+    "public/**/*"
+  ],
+  "extraMetadata": {
+    "main": "electron/main.cjs"
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64", "arm64"]
+      },
+      {
+        "target": "portable",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/icon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  },
+  "linux": {
+    "target": [
+      "AppImage",
+      "deb"
+    ],
+    "category": "Graphics",
+    "icon": "public/pwa-512x512.png",
+    "desktop": {
+      "Name": "Universal Drawing Studio",
+      "Comment": "Vector, Diagramming & Electrical Schematic Studio",
+      "Categories": "Graphics;VectorGraphics;Engineering;",
+      "StartupWMClass": "Universal Drawing Studio"
+    }
+  }
+}

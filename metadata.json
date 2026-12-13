@@ -1,0 +1,6 @@
+{
+  "name": "Universal Drawing Studio",
+  "description": "Cross-platform vector graphics, freehand sketching, computer science diagramming, and electrical schematic CAD studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

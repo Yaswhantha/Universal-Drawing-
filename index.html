@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Universal Drawing Studio</title>
+    <meta name="description" content="Cross-platform vector graphics, freehand sketching, computer science diagramming, and electrical schematic CAD studio." />
+    <meta property="og:title" content="Universal Drawing Studio" />
+    <meta property="og:description" content="Draw anything from freehand sketches to ER diagrams, UML, network topologies, and electrical schematics." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="UDS Studio" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="alternate icon" type="image/x-icon" href="./icon.ico" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-blue-600/20">
+    <div id="root">
+      <div style="height:100%;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#0f172a;color:#f8fafc;font-family:system-ui,-apple-system,sans-serif;">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64" fill="none" aria-hidden="true">
+          <rect width="512" height="512" rx="112" fill="#0F172A" stroke="#1E293B" stroke-width="12"/>
+          <path d="M128 340L212 164L296 286L384 148" stroke="#38BDF8" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="128" cy="340" r="24" fill="#2563EB" stroke="#F8FAFC" stroke-width="10"/>
+          <circle cx="212" cy="164" r="24" fill="#2563EB" stroke="#F8FAFC" stroke-width="10"/>
+          <circle cx="296" cy="286" r="24" fill="#2563EB" stroke="#F8FAFC" stroke-width="10"/>
+          <circle cx="384" cy="148" r="24" fill="#F59E0B" stroke="#F8FAFC" stroke-width="10"/>
+          <path d="M140 388H372" stroke="#475569" stroke-width="14" stroke-linecap="round"/>
+        </svg>
+        <div style="font-size:16px;font-weight:700;letter-spacing:-0.01em;">Universal Drawing Studio</div>
+        <div style="font-size:12px;color:#94a3b8;">Loading studio workspace...</div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

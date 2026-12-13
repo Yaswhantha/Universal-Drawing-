@@ -1,0 +1,16 @@
+{
+  "appId": "com.universaldrawingstudio.app",
+  "appName": "Universal Drawing Studio",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0f172a"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 500,
+      "backgroundColor": "#0f172a"
+    }
+  }
+}
